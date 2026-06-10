@@ -1,0 +1,115 @@
+ <!DOCTYPE html> 
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title},~{::script})}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Page</title>
+</head>
+<body>
+    <section id="content" class="">
+
+<div class="max-w-5xl mx-auto px-6 py-12">
+  <div class="bg-white dark:bg-gray-900 border dark:border-gray-700 shadow-lg rounded-2xl p-8">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h1 class="text-4xl font-bold text-gray-800 dark:text-white mb-6">Services</h1>
+      <p class="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mb-5">
+        Contact Management System is a modern platform designed to help
+        users organize, manage, and access their contacts securely from
+        anywhere. We focus on simplicity, security, and productivity.
+      </p>
+    </div>
+
+    <!-- Mission -->
+    <div class="bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-100 dark:border-indigo-800 rounded-2xl p-8 mb-20">
+      <h2 class="text-2xl font-bold text-gray-800 dark:text-black mb-4">Our Mission</h2>
+      <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+        Our mission is to simplify contact management by providing a
+        secure, reliable, and user-friendly platform that helps users stay
+        organized and connected in both personal and professional environments.
+      </p>
+    </div>
+
+    <!-- Features -->
+    <div class="mb-20">
+      <h2 class="text-3xl font-bold text-center text-gray-800 dark:text-white mb-10 mt-5">
+        What We Offer
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 group">
+        <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 ease-in-out hover:bg-white dark:hover:bg-gray-700 hover:shadow-xl hover:scale-105 hover:-translate-y-2 group-hover:opacity-75 hover:!opacity-100">
+          <div class="text-3xl mb-3">🔒</div>
+          <h3 class="font-semibold text-lg mb-2 text-gray-800 dark:text-white">Secure Storage</h3>
+          <p class="text-gray-600 dark:text-gray-400">Store your contacts safely with reliable security measures.</p>
+        </div>
+
+        <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 ease-in-out hover:bg-white dark:hover:bg-gray-700 hover:shadow-xl hover:scale-105 hover:-translate-y-2 group-hover:opacity-75 hover:!opacity-100">
+          <div class="text-3xl mb-3">👤</div>
+          <h3 class="font-semibold text-lg mb-2 text-gray-800 dark:text-white">Easy Management</h3>
+          <p class="text-gray-600 dark:text-gray-400">Create, update, and delete contacts effortlessly.</p>
+        </div>
+
+        <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 ease-in-out hover:bg-white dark:hover:bg-gray-700 hover:shadow-xl hover:scale-105 hover:-translate-y-2 group-hover:opacity-75 hover:!opacity-100">
+          <div class="text-3xl mb-3">🔍</div>
+          <h3 class="font-semibold text-lg mb-2 text-gray-800 dark:text-white">Quick Search</h3>
+          <p class="text-gray-600 dark:text-gray-400">Find contacts instantly using smart search functionality.</p>
+        </div>
+
+        <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 ease-in-out hover:bg-white dark:hover:bg-gray-700 hover:shadow-xl hover:scale-105 hover:-translate-y-2 group-hover:opacity-75 hover:!opacity-100">
+          <div class="text-3xl mb-3">📂</div>
+          <h3 class="font-semibold text-lg mb-2 text-gray-800 dark:text-white">Organization</h3>
+          <p class="text-gray-600 dark:text-gray-400">Keep all contact information organized and accessible.</p>
+        </div>
+
+        <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 ease-in-out hover:bg-white dark:hover:bg-gray-700 hover:shadow-xl hover:scale-105 hover:-translate-y-2 group-hover:opacity-75 hover:!opacity-100">
+          <div class="text-3xl mb-3">📱</div>
+          <h3 class="font-semibold text-lg mb-2 text-gray-800 dark:text-white">Responsive Design</h3>
+          <p class="text-gray-600 dark:text-gray-400">Access your contacts seamlessly across desktop, tablet, and mobile devices.</p>
+        </div>
+
+        <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 ease-in-out hover:bg-white dark:hover:bg-gray-700 hover:shadow-xl hover:scale-105 hover:-translate-y-2 group-hover:opacity-75 hover:!opacity-100">
+          <div class="text-3xl mb-3">⚡</div>
+          <h3 class="font-semibold text-lg mb-2 text-gray-800 dark:text-white">Fast Experience</h3>
+          <p class="text-gray-600 dark:text-gray-400">Optimized for speed and productivity in daily use.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Choose Us & Vision -->
+    <div class="grid md:grid-cols-2 gap-8 mt-10 mb-5">
+      <div class="bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800 hover:border-blue-300 dark:hover:border-blue-500 hover:bg-blue-200 dark:hover:bg-blue-900/40 rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <h2 class="text-2xl font-bold text-gray-800 dark:text-black mb-4">Why Choose Us?</h2>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+          We combine simplicity, security, and performance to create a
+          contact management solution that is easy to use and dependable.
+          Our platform is built to help users save time and stay organized.
+        </p>
+      </div>
+
+      <div class="bg-purple-50 dark:bg-purple-900/20 border border-purple-100 dark:border-purple-800 hover:border-purple-300 dark:hover:border-purple-500 hover:bg-purple-200 dark:hover:bg-purple-900/40 rounded-2xl p-8 shadow-sm hover:shadow-lg transition-all duration-300">
+        <h2 class="text-2xl font-bold text-gray-800 dark:text-black mb-4">Our Vision</h2>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+          We envision a world where managing contacts is effortless and
+          accessible, enabling people and businesses to build stronger
+          connections and improve productivity.
+        </p>
+      </div>
+    </div>
+
+    <!-- Footer Quote -->
+    <div class="mt-10 text-center border-t dark:border-gray-700 pt-10">
+      <p class="text-gray-500 dark:text-gray-500 italic text-lg">
+        "Connecting people, organizing relationships, and simplifying communication."
+      </p>
+    </div>
+
+  </div>
+</div>
+    </section>
+    <script>
+      console.log("service page");
+      console.log("service page Second");
+    </script>
+  </body>
+</html>
